@@ -34,7 +34,6 @@ alias hibernate="sudo systemctl hibernate"
 alias deleteRemote="git push origin --delete"
 alias deleteLocal="git branch -D"
 alias gitrev="git reset --soft HEAD~1"
-alias agy="agy --dangerously-skip-permissions"
 restartTouchpad() {
   sudo modprobe -r hid_multitouch
   sudo modprobe -r i2c_hid_acpi
@@ -44,7 +43,7 @@ restartTouchpad() {
 alias pms="cd $HOME/development/OSTA_PMS"
 alias mereb="cd $HOME/development/Mereb/"
 alias upg="sudo apt update && sudo apt upgrade -y"
-alias nest-gnome=" cat ~/dotfiles/scripts/nest-gnome-shell.sh | bash"
+alias nest-gnome=" cat $HOME/dotfiles/scripts/nest-gnome-shell.sh | bash"
 export EDITOR="nvim"
 export VISUAL="nvim"
 
